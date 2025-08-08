@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaksi - Toko Handphone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Formulir Transaksi</h1>
+    <marquee>Isi data dengan benar untuk menyelesaikan pembelian Anda</marquee>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Beranda</a>
+    <a href="transaksi.html">Transaksi</a>
+    <a href="invoice.html">Invoice</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="tentang.html">Tentang</a>
+  </div>
+
+  <div class="main">
+    <div class="left"></div>
+    <div class="content">
+      <form action="invoice.html">
+        <label>Nama Lengkap:</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Alamat:</label><br>
+        <textarea name="alamat" rows="3" required></textarea><br><br>
+
+        <label>Nomor HP:</label><br>
+        <input type="tel" name="hp" required><br><br>
+
+        <label>Pilih Produk:</label><br>
+        <select name="produk">
+          <option>iPhone 15 Pro Max</option>
+          <option>Redmi Note 13</option>
+          <option>Oppo A78</option>
+        </select><br><br>
+
+        <button type="submit">Proses Transaksi</button>
+      </form>
+    </div>
+    <div class="right"></div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 Toko HP Murah. All rights reserved.</p>
+  </div>
+</body>
+</html>
